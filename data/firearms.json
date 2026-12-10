@@ -1,0 +1,42 @@
+[
+  {
+    "serial_number": "GLK-17-001",
+    "firearm_type": "Handgun",
+    "ammo_type": "9x19mm Parabellum",
+    "magazine_capacity": 17,
+    "condition": "Good",
+    "is_available": true
+  },
+  {
+    "serial_number": "GLK-17-002",
+    "firearm_type": "Handgun",
+    "ammo_type": "9x19mm Parabellum",
+    "magazine_capacity": 17,
+    "condition": "Good",
+    "is_available": true
+  },
+  {
+    "serial_number": "HK-G36-101",
+    "firearm_type": "Carbine",
+    "ammo_type": "5.56x45mm NATO",
+    "magazine_capacity": 30,
+    "condition": "Good",
+    "is_available": true
+  },
+  {
+    "serial_number": "REM-870-201",
+    "firearm_type": "Shotgun",
+    "ammo_type": "12 Gauge Buckshot",
+    "magazine_capacity": 6,
+    "condition": "Good",
+    "is_available": true
+  },
+  {
+    "serial_number": "ACC-AWM-301",
+    "firearm_type": "Rifle",
+    "ammo_type": ".338 Lapua Magnum",
+    "magazine_capacity": 5,
+    "condition": "MaintenanceRequired",
+    "is_available": true
+  }
+]

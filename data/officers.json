@@ -1,0 +1,37 @@
+[
+  {
+    "force_number": "POL-101",
+    "name": "James Mitchell",
+    "rank": "Inspector",
+    "duty_status": "ActiveDuty",
+    "contact": "j.mitchell@police.uk"
+  },
+  {
+    "force_number": "POL-102",
+    "name": "Sarah Jenkins",
+    "rank": "Sergeant",
+    "duty_status": "ActiveDuty",
+    "contact": "s.jenkins@police.uk"
+  },
+  {
+    "force_number": "POL-103",
+    "name": "David O'Connor",
+    "rank": "Constable",
+    "duty_status": "ActiveDuty",
+    "contact": "d.oconnor@police.uk"
+  },
+  {
+    "force_number": "POL-104",
+    "name": "Emma Watson",
+    "rank": "Constable",
+    "duty_status": "Suspended",
+    "contact": "e.watson@police.uk"
+  },
+  {
+    "force_number": "POL-105",
+    "name": "Robert Evans",
+    "rank": "Detective",
+    "duty_status": "Retired",
+    "contact": "r.evans@police.uk"
+  }
+]
